@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RankCart — E-Commerce SEO Blog</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">Rank<span>Cart</span></a>
+      <ul class="nav-links">
+        <li><a href="#strategies">Strategies</a></li>
+        <li><a href="#checklist">Checklist</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#tips">Tips</a></li>
+        <li><a href="#newsletter" class="nav-cta">Free SEO Kit</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#strategies">Strategies</a>
+      <a href="#checklist">Checklist</a>
+      <a href="#tools">Tools</a>
+      <a href="#tips">Tips</a>
+      <a href="#newsletter">Free SEO Kit</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="orb o1"></div>
+    <div class="orb o2"></div>
+    <div class="orb o3"></div>
+
+    <div class="hero-left">
+      <div class="hero-pill">🔍 E-Commerce SEO</div>
+      <h1>Rank Higher.<br />Sell <span class="grad">More.</span><br />Pay Less for Ads.</h1>
+      <p class="hero-sub">The complete e-commerce SEO playbook — keyword research, product page optimization, technical SEO, and link building strategies that drive free organic traffic forever.</p>
+      <div class="hero-ctas">
+        <a href="#strategies" class="btn3d">Explore Strategies</a>
+        <a href="#checklist" class="btn-ghost">SEO Checklist →</a>
+      </div>
+      <div class="hero-kpis">
+        <div class="kpi"><span class="kpi-n">68%</span><span class="kpi-l">of clicks go to top 5 results</span></div>
+        <div class="kpi-sep"></div>
+        <div class="kpi"><span class="kpi-n">Free</span><span class="kpi-l">organic traffic — forever</span></div>
+        <div class="kpi-sep"></div>
+        <div class="kpi"><span class="kpi-n">14.6%</span><span class="kpi-l">SEO close rate vs 1.7% outbound</span></div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <!-- 3D Search Engine Scene -->
+      <div class="serp-scene">
+        <div class="serp-card sc-main">
+          <div class="serp-label">Google Search</div>
+          <div class="serp-bar">
+            <span class="serp-dot sd-r"></span>
+            <span class="serp-dot sd-y"></span>
+            <span class="serp-dot sd-g"></span>
+            <div class="serp-url">google.com/search?q=best+running+shoes</div>
+          </div>
+          <div class="serp-result sr1">
+            <div class="sr-pos p1">1</div>
+            <div class="sr-info">
+              <div class="sr-url">yourstore.com/running-shoes</div>
+              <div class="sr-title">Best Running Shoes 2025 — Free Shipping</div>
+              <div class="sr-desc">Shop our collection of top-rated running shoes...</div>
+            </div>
+            <div class="sr-crown">👑</div>
+          </div>
+          <div class="serp-result sr2">
+            <div class="sr-pos p2">2</div>
+            <div class="sr-info">
+              <div class="sr-url">competitor1.com/shoes</div>
+              <div class="sr-title">Running Shoes — Competitor Store</div>
+              <div class="sr-desc">Browse our range of athletic footwear...</div>
+            </div>
+          </div>
+          <div class="serp-result sr3">
+            <div class="sr-pos p3">3</div>
+            <div class="sr-info">
+              <div class="sr-url">competitor2.com/running</div>
+              <div class="sr-title">Running Shoes for Men & Women</div>
+              <div class="sr-desc">Find the perfect pair of running shoes...</div>
+            </div>
+          </div>
+        </div>
+        <!-- Floating stat badges -->
+        <div class="stat-badge sb-a">📈 +320% Organic Traffic</div>
+        <div class="stat-badge sb-b">🔑 #1 Keyword Ranking</div>
+        <div class="stat-badge sb-c">💰 $0 Ad Spend</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="si-row">
+      <div class="si"><b>53%</b><span>of website traffic comes from organic search</span></div>
+      <div class="sdv"></div>
+      <div class="si"><b>3.5B</b><span>Google searches per day</span></div>
+      <div class="sdv"></div>
+      <div class="si"><b>10x</b><span>more traffic than paid ads long-term</span></div>
+      <div class="sdv"></div>
+      <div class="si"><b>$0</b><span>cost per click for ranked keywords</span></div>
+    </div>
+  </div>
+
+  <!-- CATEGORY FILTER -->
+  <section class="filter-sec" id="strategies">
+    <div class="container">
+      <div class="eyebrow">Browse by Type</div>
+      <div class="pill-row" id="pillRow">
+        <button class="pill active" data-cat="all">All Strategies</button>
+        <button class="pill" data-cat="keyword">Keyword Research</button>
+        <button class="pill" data-cat="onpage">On-Page SEO</button>
+        <button class="pill" data-cat="technical">Technical SEO</button>
+        <button class="pill" data-cat="content">Content SEO</button>
+        <button class="pill" data-cat="linkbuilding">Link Building</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRATEGIES GRID -->
+  <section class="strat-section">
+    <div class="container">
+      <div class="grid-hd">
+        <h2>🔍 E-Commerce SEO Strategies</h2>
+        <div class="sort-wrap">
+          <label for="sortEl">Sort:</label>
+          <select id="sortEl">
+            <option value="impact">Highest Impact</option>
+            <option value="difficulty">Easiest First</option>
+            <option value="newest">Newest</option>
+          </select>
+        </div>
+      </div>
+      <div class="strat-grid" id="stratGrid"></div>
+    </div>
+  </section>
+
+  <!-- SEO CHECKLIST -->
+  <section class="checklist-sec" id="checklist">
+    <div class="container">
+      <div class="eyebrow">Quick Wins</div>
+      <h2>The E-Commerce SEO Checklist</h2>
+      <p class="sec-sub">Work through this checklist for every product page and category page on your store.</p>
+      <div class="checklist-grid" id="checklistGrid"></div>
+    </div>
+  </section>
+
+  <!-- TOOLS SECTION -->
+  <section class="tools-sec" id="tools">
+    <div class="container">
+      <div class="eyebrow">Must-Have Tools</div>
+      <h2>Best E-Commerce SEO Tools in 2025</h2>
+      <div class="tools-grid">
+
+        <div class="tool-card" data-tilt>
+          <div class="tc-glow"></div>
+          <div class="tc-icon">🔬</div>
+          <h3>Ahrefs</h3>
+          <div class="tc-stars">★★★★★</div>
+          <div class="tc-price">From $99/mo</div>
+          <p>The most powerful backlink and keyword research tool. Site Explorer shows exactly what your competitors rank for and where their links come from.</p>
+          <div class="tc-tags">
+            <span class="tctag">Backlink Analysis</span>
+            <span class="tctag g">Keyword Explorer</span>
+            <span class="tctag p">Site Audit</span>
+          </div>
+        </div>
+
+        <div class="tool-card" data-tilt>
+          <div class="tc-glow"></div>
+          <div class="tc-icon">📊</div>
+          <h3>SEMrush</h3>
+          <div class="tc-stars">★★★★★</div>
+          <div class="tc-price">From $129/mo</div>
+          <p>Best all-in-one SEO suite. Position tracking, site audit, competitor research, and a content marketing toolkit built for e-commerce stores.</p>
+          <div class="tc-tags">
+            <span class="tctag">Position Tracking</span>
+            <span class="tctag g">Competitor Gap</span>
+            <span class="tctag p">Content Toolkit</span>
+          </div>
+        </div>
+
+        <div class="tool-card" data-tilt>
+          <div class="tc-glow"></div>
+          <div class="tc-icon">🎯</div>
+          <h3>Google Search Console</h3>
+          <div class="tc-stars">★★★★★</div>
+          <div class="tc-price">100% Free</div>
+          <p>The most important free tool for any e-commerce store. Shows exactly which queries drive impressions and clicks, plus crawl errors and Core Web Vitals.</p>
+          <div class="tc-tags">
+            <span class="tctag">Query Reports</span>
+            <span class="tctag g">Core Web Vitals</span>
+            <span class="tctag p">Free Forever</span>
+          </div>
+        </div>
+
+        <div class="tool-card" data-tilt>
+          <div class="tc-glow"></div>
+          <div class="tc-icon">⚡</div>
+          <h3>Screaming Frog</h3>
+          <div class="tc-stars">★★★★☆</div>
+          <div class="tc-price">Free – £199/yr</div>
+          <p>The industry standard for technical SEO crawls. Finds broken links, duplicate content, missing meta tags, and redirect chains across your entire store.</p>
+          <div class="tc-tags">
+            <span class="tctag">Site Crawl</span>
+            <span class="tctag g">Broken Links</span>
+            <span class="tctag p">Redirects</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS SECTION -->
+  <section class="tips-sec" id="tips">
+    <div class="container">
+      <div class="eyebrow">Expert Advice</div>
+      <h2>E-Commerce SEO Tips That Move the Needle</h2>
+      <div class="tips-grid">
+        <div class="tip3d">
+          <div class="tip-num-bg">01</div>
+          <div class="tip-ico">🎯</div>
+          <h3>Target Long-Tail Keywords</h3>
+          <p>Short keywords like "shoes" are impossible to rank for. Target "best waterproof hiking shoes for women under $100" — high intent, low competition, converts 3x better.</p>
+          <div class="tip-win">3x Higher Conversion</div>
+        </div>
+        <div class="tip3d">
+          <div class="tip-num-bg">02</div>
+          <div class="tip-ico">📝</div>
+          <h3>Write 1,000+ Word Product Descriptions</h3>
+          <p>Most stores have 50-word descriptions. Write 1,000+ words covering: features, benefits, use cases, FAQs, size guides, and comparisons. Google rewards comprehensiveness.</p>
+          <div class="tip-win">+156% Organic Traffic</div>
+        </div>
+        <div class="tip3d">
+          <div class="tip-num-bg">03</div>
+          <div class="tip-ico">🖼️</div>
+          <h3>Optimize Every Product Image</h3>
+          <p>Compress images to under 100KB with WebP format. Add keyword-rich alt text to every image. Create an image sitemap. Image search drives 22% of all Google searches.</p>
+          <div class="tip-win">+22% Search Visibility</div>
+        </div>
+        <div class="tip3d">
+          <div class="tip-num-bg">04</div>
+          <div class="tip-ico">🔗</div>
+          <h3>Build Internal Links Strategically</h3>
+          <p>Link from blog posts to product pages, from category pages to bestsellers. Use descriptive anchor text. Internal links pass PageRank and help Google understand your site structure.</p>
+          <div class="tip-win">+40% Page Authority</div>
+        </div>
+        <div class="tip3d">
+          <div class="tip-num-bg">05</div>
+          <div class="tip-ico">⭐</div>
+          <h3>Add Schema Markup for Products</h3>
+          <p>Product schema shows star ratings, price, and stock status directly in Google results. Rich snippets increase CTR by 20–30% without changing your ranking position.</p>
+          <div class="tip-win">+30% Click-Through Rate</div>
+        </div>
+        <div class="tip3d">
+          <div class="tip-num-bg">06</div>
+          <div class="tip-ico">⚡</div>
+          <h3>Fix Core Web Vitals First</h3>
+          <p>Google uses CWV as a ranking signal. Target: LCP under 2.5s, FID under 100ms, CLS under 0.1. Use PageSpeed Insights to identify and fix your biggest speed issues first.</p>
+          <div class="tip-win">Direct Ranking Factor</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter" id="newsletter">
+    <div class="nl-orb nl-o1"></div>
+    <div class="nl-orb nl-o2"></div>
+    <div class="container nl-inner">
+      <div class="nl-left">
+        <div class="nl-tag">🎁 Free Download</div>
+        <h2>Get the Complete<br /><span class="grad">E-Commerce SEO Kit</span></h2>
+        <p>Used by 9,000+ online store owners to rank on page 1 without spending a dollar on ads.</p>
+        <ul class="nl-list">
+          <li>📋 100-point SEO audit checklist</li>
+          <li>🔑 Keyword research template (Google Sheets)</li>
+          <li>✍️ Product page SEO copywriting guide</li>
+          <li>🔗 Link building outreach email templates</li>
+          <li>⚡ Core Web Vitals fix guide (step-by-step)</li>
+          <li>🗺️ Technical SEO site structure map</li>
+        </ul>
+      </div>
+      <div class="nl-right">
+        <div class="nl-3d-box">
+          <h3>Send Me the Free SEO Kit</h3>
+          <p class="nl-sub">Instant delivery. No credit card needed.</p>
+          <div class="nl-field">
+            <label>First Name</label>
+            <input type="text" id="nlName" placeholder="Your first name" />
+          </div>
+          <div class="nl-field">
+            <label>Email Address</label>
+            <input type="email" id="nlEmail" placeholder="your@store.com" />
+          </div>
+          <div class="nl-field">
+            <label>Your Store Platform</label>
+            <select id="nlPlatform">
+              <option value="">Select platform...</option>
+              <option>Shopify</option>
+              <option>WooCommerce</option>
+              <option>BigCommerce</option>
+              <option>Magento</option>
+              <option>Wix / Squarespace</option>
+              <option>Custom / Other</option>
+            </select>
+          </div>
+          <button class="btn3d full" id="nlBtn">Get Free SEO Kit →</button>
+          <p class="nl-fine">No spam. Unsubscribe anytime. Instant delivery.</p>
+          <div class="nl-ok" id="nlSuccess">🎉 SEO Kit sent! Check your inbox now.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container foot-row">
+      <a href="#" class="logo">Rank<span>Cart</span></a>
+      <p>© 2025 RankCart. The ultimate e-commerce SEO blog.</p>
+      <div class="foot-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
